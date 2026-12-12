@@ -3,6 +3,7 @@ from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
 
 from app.api.auth import router as auth_router
+from app.api.news import router as news_router
 from app.database.connection import engine
 
 app = FastAPI(
@@ -11,6 +12,7 @@ app = FastAPI(
     version="1.0.0",
 )
 app.include_router(auth_router)
+app.include_router(news_router)
 
 
 @app.get("/")
