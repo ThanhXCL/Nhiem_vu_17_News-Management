@@ -1,4 +1,4 @@
-# News-Management | Nhiệm vụ 17
+# Nhiệm vụ 17
 
 Backend quản lý tin tức bằng Python, FastAPI và SQLAlchemy. MySQL là cơ sở dữ liệu chính. SQLite dùng được khi chạy thử trên máy cá nhân.
 
@@ -6,8 +6,8 @@ Backend quản lý tin tức bằng Python, FastAPI và SQLAlchemy. MySQL là c�
 
 | Thành viên | Phần việc | Nhánh |
 | --- | --- | --- |
-| [UTKiet5278](https://github.com/UTKiet5278) | Cấu trúc FastAPI, biến môi trường, MySQL, schema xác thực, đăng ký/đăng nhập và quyền admin | `utkiet5278/nen-tang-auth` |
-| [ThanhXCL](https://github.com/ThanhXCL) | API đọc tin, quản trị tin gồm thêm/sửa/xóa/tìm kiếm/sắp xếp, quản lý ảnh và kiểm thử tích hợp | `nv17/tin-tuc-va-tep` |
+| [Kiệt](https://github.com/UTKiet5278) | Cấu trúc FastAPI, biến môi trường, MySQL, schema xác thực, đăng ký/đăng nhập và quyền admin | `utkiet5278/nen-tang-auth` |
+| [Thạnh](https://github.com/ThanhXCL) | API đọc tin, quản trị tin gồm thêm/sửa/xóa/tìm kiếm/sắp xếp, quản lý ảnh và kiểm thử tích hợp | `nv17/tin-tuc-va-tep` |
 
 Nhánh tin tức và tệp kế thừa nhánh nền tảng. Bảng mô tả phân công. Lịch sử Git thể hiện tác giả và người gửi thay đổi.
 
